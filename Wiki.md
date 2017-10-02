@@ -82,7 +82,7 @@
 <ac:task-list>
 <ac:task>
 <ac:task-id>15</ac:task-id>
-<ac:task-status>incomplete</ac:task-status>
+<ac:task-status>complete</ac:task-status>
 <ac:task-body>
       <strong>Check to ensure this uniqueID for clientID doesn't exist already (ensure same for open positions)</strong>
     </ac:task-body>
@@ -550,51 +550,6 @@
         </p>
         <p>
           <span class="sBracket structure-1" style="color: rgb(102,102,102);">
-            <br/>
-          </span>
-        </p>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="1">GET /marketData/allPrices</td>
-      <td colspan="1">N/A</td>
-      <td colspan="1">
-        <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">200 OK</span>
-        </p>
-        <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">{ <a/> </span>
-          <br/>
-          <span style="color: rgb(85,85,85);">   </span>
-          <span class="sObjectK">"market_11111"</span>
-          <span class="sColon" style="color: rgb(102,102,102);">:</span>
-          <span class="sObjectV" style="color: rgb(85,85,85);">354.7</span>
-          <span class="sComma" style="color: rgb(102,102,102);">,</span>
-          <br/>
-          <span style="color: rgb(85,85,85);">   </span>
-          <span class="sObjectK">"market_22222"</span>
-          <span class="sColon" style="color: rgb(102,102,102);">:</span>
-          <span class="sObjectV" style="color: rgb(85,85,85);">255.03</span>
-          <span class="sComma" style="color: rgb(102,102,102);">,</span>
-          <br/>
-          <span style="color: rgb(85,85,85);">   </span>
-          <span class="sObjectK">"market_33333"</span>
-          <span class="sColon" style="color: rgb(102,102,102);">:</span>
-          <span class="sObjectV" style="color: rgb(85,85,85);">633</span>
-          <br/>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">}</span>
-        </p>
-        <p>
-          <span class="sBracket structure-1" style="color: rgb(102,102,102);">or</span>
-        </p>
-        <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
-        </p>
-        <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when retrieving all market prices"</span>
-        </p>
-        <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">
             <br/>
           </span>
         </p>
