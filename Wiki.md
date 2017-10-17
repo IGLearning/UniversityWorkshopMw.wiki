@@ -15,9 +15,6 @@
     <strong>Prepare for reality</strong>
   </li>
   <li>
-    <strong>Promote IG name</strong>
-  </li>
-  <li>
     <strong>Make it simple (Business perspective - only buy)</strong>
   </li>
 </ul>
