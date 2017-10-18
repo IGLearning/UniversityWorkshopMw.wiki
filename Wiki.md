@@ -1,3 +1,37 @@
+<p>
+  <strong style="font-size: 20.0px;">Information</strong>
+</p>
+<h4>Client Flow</h4>
+<p>
+  <ac:structured-macro ac:macro-id="54e5c8a1-3255-476a-9e9f-c613b64af40c" ac:name="gliffy" ac:schema-version="1">
+    <ac:parameter ac:name="name">ClientFlow Copy</ac:parameter>
+  </ac:structured-macro>
+</p>
+<p class="p2">
+  <br/>
+</p>
+<h4>MarketData Flow</h4>
+<p>
+  <ac:structured-macro ac:macro-id="de832794-783c-40d1-8b04-9b9d9bd3834c" ac:name="gliffy" ac:schema-version="1">
+    <ac:parameter ac:name="name">MarketDataFlow</ac:parameter>
+  </ac:structured-macro>
+</p>
+<h4 class="p2">OpenPosition Flow</h4>
+<p>
+  <ac:structured-macro ac:macro-id="579203ca-b2b0-4ed5-ae09-3aaef4062517" ac:name="gliffy" ac:schema-version="1">
+    <ac:parameter ac:name="name">Open Position Flow</ac:parameter>
+  </ac:structured-macro>
+</p>
+<p>
+  <br/>
+</p>
+<p>
+  <br/>
+</p>
+<hr/>
+<p>
+  <br/>
+</p>
 <h1>Client funds calculations:</h1>
 <table class="wrapped">
   <colgroup>
@@ -135,7 +169,8 @@
         </p>
         <p>or</p>
         <p>400 BAD REQUEST</p>
-        <p>"Username=Mike12345 is already used. Please create another one"</p>
+        <p>"<span style="color: rgb(106,135,89);">Username=Mike12345 </span>
+          <span style="color: rgb(106,135,89);"> is already used. Please create another one</span>"</p>
         <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">or</span>
         </p>
@@ -143,8 +178,8 @@
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
         </p>
         <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when creating a new client"</span>
-        </p>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Something went wrong when creating a new client</span>"</p>
       </td>
     </tr>
     <tr>
@@ -197,8 +232,8 @@
           <span style="color: rgb(102,102,102);">404 NOT FOUND</span>
         </p>
         <p>
-          <span style="color: rgb(102,102,102);">"No available client data for clientId=client_ID"</span>
-        </p>
+          <span style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">No available client data for clientId=client_1</span>"</p>
         <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">or</span>
         </p>
@@ -206,8 +241,8 @@
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
         </p>
         <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when retrieving available funds"</span>
-        </p>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Something went wrong when retrieving client data</span>"</p>
       </td>
     </tr>
     <tr>
@@ -320,8 +355,8 @@
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
         </p>
         <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when retrieving all market data"</span>
-        </p>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Something went wrong when retrieving all market data</span>"</p>
         <p>
           <span class="sBracket structure-1" style="color: rgb(102,102,102);">
             <br/>
@@ -374,8 +409,21 @@
           <span class="sObjectK">"profitAndLoss"</span>
           <span class="sColon" style="color: rgb(102,102,102);">:</span>
           <span class="sObjectV" style="color: rgb(85,85,85);">40</span>
+          <span class="sObjectV" style="color: rgb(85,85,85);">
+            <span style="color: rgb(102,102,102);">,</span>
+          </span>
+        </p>
+        <p>
+          <span style="color: rgb(85,85,85);">   </span>
+          <span style="color: rgb(85,85,85);">   </span>
+          <span class="sObjectK">"buySize"</span>
+          <span class="sColon" style="color: rgb(102,102,102);">:</span>
+          <span class="sColon" style="color: rgb(102,102,102);">
+            <span style="color: rgb(85,85,85);">1</span>
+          </span>
           <span class="sComma" style="color: rgb(102,102,102);">,</span>
-          <br/>
+        </p>
+        <p>
           <span style="color: rgb(85,85,85);">   </span>
           <span style="color: rgb(85,85,85);">   </span>
           <span class="sObjectK">"openingPrice"</span>
@@ -409,7 +457,19 @@
           <span class="sColon" style="color: rgb(102,102,102);">:</span>
           <span class="sObjectV" style="color: rgb(85,85,85);">20</span>
           <span class="sComma" style="color: rgb(102,102,102);">,</span>
+        </p>
+        <p>
           <br/>
+        </p>
+        <p>
+          <span style="color: rgb(85,85,85);">   </span>
+          <span style="color: rgb(85,85,85);">   </span>
+          <span class="sObjectK">"buySize"</span>
+          <span class="sColon" style="color: rgb(102,102,102);">:</span>
+          <span class="sColon">1</span>
+          <span class="sComma" style="color: rgb(102,102,102);">,</span>
+        </p>
+        <p>
           <span style="color: rgb(85,85,85);">   </span>
           <span style="color: rgb(85,85,85);">   </span>
           <span class="sObjectK">"openingPrice"</span>
@@ -443,7 +503,19 @@
           <span class="sColon" style="color: rgb(102,102,102);">:</span>
           <span class="sObjectV" style="color: rgb(85,85,85);">-14.8</span>
           <span class="sComma" style="color: rgb(102,102,102);">,</span>
+        </p>
+        <p>
           <br/>
+        </p>
+        <p>
+          <span style="color: rgb(85,85,85);">   </span>
+          <span style="color: rgb(85,85,85);">   </span>
+          <span class="sObjectK">"buySize"</span>
+          <span class="sColon" style="color: rgb(102,102,102);">:</span>
+          <span class="sColon">1</span>
+          <span class="sComma" style="color: rgb(102,102,102);">,</span>
+        </p>
+        <p>
           <span style="color: rgb(85,85,85);">   </span>
           <span style="color: rgb(85,85,85);">   </span>
           <span class="sObjectK">"openingPrice"</span>
@@ -456,40 +528,25 @@
           <span class="sBracket structure-1" style="color: rgb(102,102,102);">]</span>
         </p>
         <p>
-          <br/>
+          <span class="sBracket structure-1" style="color: rgb(102,102,102);">or</span>
         </p>
         <p>
           <span style="color: rgb(102,102,102);">404 NOT FOUND</span>
         </p>
         <p>
-          <br/>
-        </p>
-        <p>
-          <span style="color: rgb(102,102,102);">"No available open positions for clientId=client_12345"</span>
-        </p>
-        <p>
-          <br/>
+          <span style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">No open positions were available for client: client_1</span>
+          <span style="color: rgb(102,102,102);">"</span>
         </p>
         <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">or</span>
         </p>
         <p>
-          <br/>
-        </p>
-        <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
         </p>
         <p>
-          <br/>
-        </p>
-        <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when retrieving client's open positions"</span>
-        </p>
-        <p>
-          <span class="sBracket structure-1" style="color: rgb(102,102,102);">
-            <br/>
-          </span>
-        </p>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Something went wrong while getting client positions</span>"</p>
       </td>
     </tr>
     <tr>
@@ -508,13 +565,6 @@
           <span class="sObjectK">"buySize"</span>
           <span class="sColon" style="color: rgb(102,102,102);">:</span>
           <span class="sObjectV" style="color: rgb(85,85,85);">1</span>
-          <span class="sComma" style="color: rgb(102,102,102);">,</span>
-          <br/>
-          <span style="color: rgb(85,85,85);">   </span>
-          <span class="sObjectK">"openingPrice"</span>
-          <span class="sColon" style="color: rgb(102,102,102);">:</span>
-          <span class="sObjectV" style="color: rgb(85,85,85);">456</span>
-          <span class="sComma" style="color: rgb(102,102,102);">,</span>
           <br/>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">}</span>
         </p>
@@ -527,7 +577,21 @@
         <p>payload/header to include: openPositionId</p>
         <p>or</p>
         <p>400 BAD REQUEST</p>
-        <p>payload/header to include: amount client needs to open position or a string saying how much client needs e.g. "Client does not have sufficient funds to open position. Client needs +£400 to open the position."</p>
+        <pre>
+          <span style="color: rgb(106,135,89);">"Client: client_1</span>
+          <span style="color: rgb(106,135,89);"> lacked sufficient funds to trade"</span>
+        </pre>
+        <p>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Could not open position for clientId: client_1</span>
+          <span style="color: rgb(102,102,102);">"</span>
+        </p>
+        <p>
+          <br/>
+        </p>
+        <pre>
+          <span style="color: rgb(106,135,89);">"No available price for marketId=market_1"</span>
+        </pre>
         <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">or</span>
         </p>
@@ -535,24 +599,37 @@
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
         </p>
         <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when creating a new client"</span>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Something went wrong when opening a position</span>
+          <span style="color: rgb(102,102,102);">"</span>
         </p>
       </td>
     </tr>
     <tr>
-      <td colspan="1">POST /openPositions/{clientId}/{openPositionId}/{closingPrice}</td>
+      <td colspan="1">POST /openPositions/{clientId}/{openPositionId}/</td>
       <td colspan="1">
-        <span>N/A - just send clientId, openPositionId and closingPrice as <span>path variable</span>
+        <span>N/A - just send clientId, openPositionId as <span>path variable</span>
         </span>
       </td>
       <td colspan="1">
         <p>200 OK - responds with closing profit and loss</p>
         <p>or</p>
         <p>
-          <span style="color: rgb(102,102,102);">404 NOT FOUND</span>
+          <span style="color: rgb(102,102,102);">400 BAD REQUEST </span>
         </p>
         <p>
-          <span style="color: rgb(102,102,102);">"No open position with id=position_12"</span>
+          <span style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">No available price for open position's market.</span>
+          <span style="color: rgb(102,102,102);">"</span>
+        </p>
+        <p>
+          <br/>
+        </p>
+        <p>
+          <span style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Client:client_1 </span>
+          <span style="color: rgb(106,135,89);">had no open positions or no positions matching id: position_1</span>
+          <span style="color: rgb(102,102,102);">"</span>
         </p>
         <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">or</span>
@@ -561,7 +638,10 @@
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">500 INTERNAL SERVER ERROR</span>
         </p>
         <p>
-          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"Something went wrong when closing open position"</span>
+          <span class="sBrace structure-1" style="color: rgb(102,102,102);">"</span>
+          <span style="color: rgb(106,135,89);">Could not close position:position_1</span>
+          <span style="color: rgb(106,135,89);"> for client:client_1</span>
+          <span style="color: rgb(102,102,102);">"</span>
         </p>
       </td>
     </tr>
