@@ -586,12 +586,11 @@
           <span style="color: rgb(106,135,89);">Could not open position for clientId: client_1</span>
           <span style="color: rgb(102,102,102);">"</span>
         </p>
-        <p>
-          <br/>
-        </p>
         <pre>
           <span style="color: rgb(106,135,89);">"No available price for marketId=market_1"</span>
         </pre>
+        <p>"<span style="color: rgb(106,135,89);">No buy size given for open position, so cannot open position."</span>
+        </p>
         <p>
           <span class="sBrace structure-1" style="color: rgb(102,102,102);">or</span>
         </p>
